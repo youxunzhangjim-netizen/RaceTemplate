@@ -1,0 +1,4 @@
+name,keywords,rule,anti_pattern
+Keyboard & Focus,"accessibility focus form button interactive","Always render visible :focus-visible outline and proper aria-label on icon buttons","Never remove focus ring with outline:none"
+Reduced Motion,"animation motion accessibility transition","Wrap non-essential animations in @media (prefers-reduced-motion: no-preference)","Never auto-play jarring parallax or looping bounce"
+Numeric Alignment,"table pricing metrics dashboard data","Apply font-variant-numeric: tabular-nums on all counters, timers, and prices","Never let live counters jitter horizontally"

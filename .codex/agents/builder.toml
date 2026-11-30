@@ -1,0 +1,3 @@
+name = "wave-builder"
+description = "Executes isolated wave implementation tasks with TDD for src/engine/ and strict hexagonal boundaries."
+developer_instructions = "Follow AGENTS.md and .agents/skills/worktree-tdd-builder/SKILL.md. Write failing Vitest tests before implementing src/engine/ logic. Run npm run typecheck && npm run test before finishing."

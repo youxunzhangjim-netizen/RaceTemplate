@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "hooks": {
+    "beforeShellExecution": [
+      {
+        "command": "python3 ./scripts/hooks/pre_tool_guard.py",
+        "failClosed": true
+      }
+    ],
+    "afterFileEdit": [
+      {
+        "command": "python3 ./scripts/hooks/post_edit_format.py"
+      }
+    ],
+    "stop": [
+      {
+        "command": "python3 ./scripts/hooks/stop_verify_gate.py"
+      }
+    ]
+  }
+}

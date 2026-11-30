@@ -1,0 +1,9 @@
+{
+  "skill": "example-skill",
+  "should_trigger": [
+    "Run spec-to-architecture on PROJECT_SPEC.md to create wave tasks."
+  ],
+  "should_not_trigger": [
+    "Audit Devpost legal IP clauses before coding."
+  ]
+}

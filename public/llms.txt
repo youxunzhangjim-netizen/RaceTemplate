@@ -1,0 +1,12 @@
+# RaceTemplate
+
+> A reusable web starter with a sample engine and guest sessions; no sponsor integration or live billing is enabled.
+
+## Demo
+- [Sample workspace](/): Deterministic reference engine, not a finished competition entry.
+- [Commercial roadmap](/pricing): Planned capabilities; checkout and paid access are unavailable.
+
+## Draft policy pages
+- [Terms draft](/terms): Must be replaced with product-specific terms before launch.
+- [Privacy draft](/privacy): Must describe the actual product and data handling.
+- [Refund draft](/refund): No live payment or refund service is offered by this template.

@@ -1,0 +1,54 @@
+{
+  "name": "race-template",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "sync:agents": "node scripts/run-python.mjs scripts/sync-agents.py",
+    "sync:check": "node scripts/run-python.mjs scripts/sync-agents.py --check",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate:local": "wrangler d1 migrations apply race-template-db --local",
+    "bundle:check": "wrangler deploy --dry-run --outdir .wrangler/dry-run",
+    "verify:git": "node scripts/run-python.mjs scripts/check-fresh-git.py",
+    "verify:saas": "node scripts/run-python.mjs scripts/verify-saas-launch.py",
+    "verify:all": "npm run verify:baseline",
+    "deploy": "npm run build && wrangler deploy",
+    "setup:local": "node scripts/setup-local.mjs",
+    "verify:baseline": "node scripts/run-python.mjs scripts/verify-baseline.py",
+    "verify:submission": "node scripts/run-python.mjs scripts/verify-submission.py",
+    "test:smoke": "node scripts/smoke-http.mjs",
+    "test:integration": "node scripts/smoke-local.mjs"
+  },
+  "dependencies": {
+    "better-auth": "1.7.29",
+    "drizzle-orm": "0.45.4",
+    "hono": "^4.10.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "1.70.2",
+    "@cloudflare/workers-types": "5.20261129.1",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.5.0",
+    "drizzle-kit": "^0.31.0",
+    "prettier": "^3.6.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0",
+    "vite": "6.4.6",
+    "vitest": "5.1.2",
+    "wrangler": "4.169.1",
+    "@types/node": "^24.0.0"
+  },
+  "engines": {
+    "node": ">=24 <25"
+  }
+}

@@ -1,0 +1,3 @@
+name,keywords,chart_type,guidelines
+Telemetry Sparkline,"metrics latency usage dashboard real-time","SVG Line / Area","Always label axes, use tabular-nums, avoid rainbow palettes"
+Comparison Bar,"benchmark pricing comparison analytics","Horizontal Bar","Sort descending, direct data labels, >= 4.5:1 contrast"

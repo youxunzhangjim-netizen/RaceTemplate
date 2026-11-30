@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "event": {
+    "name": "",
+    "rules_url": "",
+    "rules_reviewed_on": "",
+    "submission_deadline": "",
+    "eligibility_confirmed": false,
+    "rules_review_file": ""
+  },
+  "project": {
+    "name": "",
+    "summary": ""
+  },
+  "requirements": {
+    "repository_required": null,
+    "public_repository": null,
+    "working_demo_required": null,
+    "video_required": null,
+    "license_required": null,
+    "ai_disclosure_required": null,
+    "prior_work_disclosure_required": null,
+    "video_max_seconds": null,
+    "video_limit_inclusive": null,
+    "required_files": [],
+    "integration_proof_files": []
+  },
+  "evidence": {
+    "repository_url": "",
+    "repository_public_confirmed": false,
+    "demo_url": "",
+    "demo_verified_on": "",
+    "video_url": "",
+    "video_duration_seconds": null,
+    "license_file": "",
+    "ai_disclosure_file": "",
+    "prior_work_disclosure_file": ""
+  }
+}

@@ -1,0 +1,9 @@
+---
+description: Thin Cursor project pointer to AGENTS.md and progressive Agent Skills in .agents/skills/ without duplicating charter text.
+globs: "src/**, tests/**, scripts/**"
+alwaysApply: false
+---
+
+Follow the engineering invariants in `AGENTS.md` (single source of truth).
+Load domain procedures on demand from `.agents/skills/*/SKILL.md`.
+Note: Disable third-party Claude Code hook import in Cursor settings if `.cursor/hooks.json` is active to prevent duplicate hook execution.

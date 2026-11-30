@@ -1,0 +1,21 @@
+{
+  "name": "30-second-judge-golden-path",
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "assertions": [
+    "Judge Demo Mode banner renders without signup wall",
+    "Seed input populates automatically",
+    "Core engine endpoint returns HTTP 200 with deterministic JSON",
+    "Zero uncaught console errors"
+  ]
+}
